@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+
+        setTimeout(() => {
+            console.log("Hello, World!");
+            
+        },3000)
+
+        setTimeout(() => {
+            console.log(5);
+            
+        },0)
+
+        setTimeout(() => {
+            console.log(4);
+            
+        },1000)        
+
+        setTimeout(() => {
+            console.log(3);
+            
+        },2000)
+
+
+        setTimeout(() => {
+            console.log(2);
+            
+        },3000)
+        
+        setTimeout(() => {
+            console.log(1);
+            
+        },4000)
+        
+        setTimeout(() => {
+            console.log("Go!");
+            
+        },5000)
+
+        function greetUser(name) {
+            setTimeout(() => {
+                console.log(`Hello, ${name}`);
+                
+            },2000)
+        }
+
+        greetUser("bhai")
+
+        let clearTimer = setTimeout(() => {
+            console.log("Hello");
+        })
+
+        clearTimeout(clearTimer)
+
+        let count = 0
+
+        let interval = setInterval(() => {
+            console.log("Learning JavaScript");
+            
+            count++
+
+            if(count >= 5){
+                clearInterval(interval)
+            }
+
+        },2000)
+
+        let intCount = 10
+        
+        let reverseInterval = setInterval(() => {
+            console.log(intCount);
+            
+            intCount--
+
+            if(intCount == 0){
+                clearInterval(reverseInterval)
+                console.log("Time's Up!");
+                
+            }
+
+        },1000)
+
+        let randomCount = 0
+
+        let randomInterval = setInterval(() => {
+            let randomNum = Math.floor(Math.random()*100) + 1
+            console.log(randomNum);
+            randomCount++
+
+            if(randomCount == 10) {
+                clearInterval(randomInterval)
+            }
+
+        },1000)
+
+        let timer = 5
+        console.log("What is 2+2?");
+
+        let countDown = setInterval(() => {
+            console.log(`Time left: ${timer} seconds`);
+            timer--
+
+            if(timer <= 0){
+                clearInterval(countDown)
+                console.log("Time Over!");
+            }
+
+        },1000)
+
+        let userAnswer = 3
+
+        setTimeout(() => {
+            if(userAnswer == 4){
+                console.log("Correct");
+            } else {
+                console.log("Wrong");
+            }
+        },5000)
+
+
+        
+
+    </script>
+
+</body>
+</html>
